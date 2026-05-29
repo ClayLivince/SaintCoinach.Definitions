@@ -67,5 +67,8 @@
   },
   "192000": {
     "label": "Banner Deco"
+  },
+  "210000": {
+    "label": "Status Effects"
   }
 }
