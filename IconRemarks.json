@@ -16,5 +16,8 @@
   },
   "068000": {
     "label": "Mount Notebook"
+  },
+  "069000": {
+    "label": "Mount Footprints"
   }
 }
