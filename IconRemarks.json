@@ -1,4 +1,13 @@
 {
+  "001000": {
+    "label": "Crafting & Gathering Action"
+  },
+  "004000": {
+    "label": "Mount, Minion"
+  },
+  "008000": {
+    "label": "Fashion Accessory"
+  },
   "059000": {
     "label": "Mount Action"
   },
