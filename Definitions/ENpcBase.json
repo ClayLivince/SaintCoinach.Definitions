@@ -224,6 +224,10 @@
       "name": "Visor"
     },
     {
+      "index": 75,
+      "name": "HideEars"
+    },
+    {
       "index": 76,
       "name": "Model{Body}"
     },
@@ -401,6 +405,14 @@
       "converter": {
         "type": "link",
         "target": "Stain"
+      }
+    },
+    {
+      "index": 103,
+      "name": "Glasses",
+      "converter": {
+        "type": "link",
+        "target": "Glasses"
       }
     },
     {
